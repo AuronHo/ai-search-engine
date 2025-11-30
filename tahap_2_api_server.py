@@ -251,7 +251,7 @@ def search_with_smart_suggestion(user_query: str, df: pd.DataFrame, weights: dic
                 categories_str = suggested_names[0]
 
             if typo_message_part:
-                final_message = f"{typo_message_part}Berikut layanan **{categories_str}** yang relevan:"
+                final_message = f"{typo_message_part}Berikut layanan **{categories_str}** untuk {corrected_query} yang relevan:"
             else:
                 final_message = f"Tidak ditemukan hasil persis. Apakah maksud Anda layanan **{categories_str} untuk {user_query}**?"
             
